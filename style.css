@@ -67,6 +67,7 @@ nav {
 .logo span {
     background: linear-gradient(135deg, #fff 0%, #007AFF 100%);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -132,9 +133,17 @@ nav ul li a:hover {
 }
 
 @keyframes float {
-    0% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
-    100% { transform: translateY(0px); }
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
 }
 
 .hero h1 {
@@ -337,20 +346,33 @@ footer nav a:hover {
 
 /* Mobile Responsiveness */
 @media (max-width: 768px) {
-    .container { padding: 0 1.5rem; }
-    
-    nav ul { display: none; } /* Simplified for demo */
-    
-    .hero h1 { font-size: 2.5rem; }
-    
-    .feature-item, .feature-item.reverse {
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    /* Simplified for demo */
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .feature-item,
+    .feature-item.reverse {
         flex-direction: column;
         gap: 2rem;
         margin-bottom: 4rem;
         text-align: center;
     }
-    
-    .feature-text h2 { font-size: 1.8rem; }
-    
-    .hero { padding: 8rem 0 4rem; }
+
+    .feature-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero {
+        padding: 8rem 0 4rem;
+    }
 }
